@@ -3,8 +3,27 @@
 <head>
   <title>Campus Canteen Ordering System</title>
   <link rel="stylesheet" href="style.css">
+
+  <!--AOS CSS-->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- library1 typewriter JS-->
+  <script src="https://unpkg.com/typewriter-effect@3/dist/core.js" defer></script>
+
+  <!-- library2 particle JS-->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+
+  <!-- library3 vanilla tilt.js-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
+
+   <!-- library4 AOS JS-->
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+
+   <!-- js after all this -->
   <script src="script.js" defer></script>
+
 </head>
+
 <body>
   <nav>
     <a href="#home">Home</a>
@@ -16,19 +35,28 @@
     <a href="#menu">Food Menu & Cart</a>
   </nav>
 
-  <section id="home">
+  <section id="home" data-aos="fade-up" >
+    <!--particle background--->
+    <div id="particles-js"></div>
+    <div class="home_content"></div>
+
     <h1>Campus Canteen Ordering System</h1>
+    <!--typewriter animation-->
+    <p class="typewriter-line">
+      <span id="typewrittertext">
+      </span>
+    </p>
     <p>Customer: <span id="customerNameText">Guest</span></p>
     <p id="statusMsg">Ready</p>
   </section>
 
-  <section id="variables">
+  <section id="variables" data-aos="fade-up">
     <h2>Variables & Scope</h2>
     <button onclick="exploreScope()">Explore Variable Scope</button>
     <p id="scopeResult"></p>
   </section>
 
-  <section id="functions">
+  <section id="functions" data-aos="fade-up">
     <h2>Functions</h2>
     <button id="btnDecl">Execute Function Declaration</button>
     <button id="btnExpr">Function Expression</button>
@@ -38,7 +66,7 @@
     <p id="fnResult"></p>
   </section>
 
-  <section id="events">
+  <section id="events" data-aos="fade-up">
     <h2>Events</h2>
     <button id="btnMouse">Test Mouse Events</button>
     <button id="btnKeyboard">Test Keyboard Events</button>
@@ -52,7 +80,7 @@
     <p id="eventResult"></p>
   </section>
 
-  <section id="triggers">
+  <section id="triggers" data-aos="fade-up">
     <h2>Event Triggers</h2>
     <button onclick="inlineHandler()">Inline Button</button>
     <button id="triggerBtn">Trigger Event</button>
@@ -62,14 +90,14 @@
     <p id="triggerResult"></p>
   </section>
 
-  <section id="popups">
+  <section id="popups" data-aos="fade-up">
     <h2>Popup Boxes</h2>
     <button id="alertBtn">Alert Box</button>
     <button id="confirmBtn">Confirm Order</button>
     <button id="promptBtn">Enter Customer Name</button>
   </section>
 
-  <section id="menu">
+  <section id="menu" data-aos="fade-up">
     <h2>Food Menu</h2>
     <div id="menuList"></div>
 
